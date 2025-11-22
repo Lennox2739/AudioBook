@@ -1,3 +1,5 @@
+> **Note:** This project is now also included in the [python-projects](https://github.com/Lennox2739/python-projects) repository as part of a consolidated collection of Python projects.
+
 # 🎵 AudioBook - PDF to Audiobook Converter
 
 A Python-based text-to-speech application that converts PDF files into audiobooks with customizable voice and speed settings. Perfect for converting documents, research papers, and ebooks into accessible audio format.
